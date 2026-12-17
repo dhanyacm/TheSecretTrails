@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thesecrettrails.com/sitemap.xml

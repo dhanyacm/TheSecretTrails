@@ -1,0 +1,922 @@
+{
+  "_note": "Add a destination by copying an entry. 'photos' and 'ourExperience' are for your own content. See README.",
+  "destinations": [
+    {
+      "id": "sikkim",
+      "name": "Sikkim",
+      "country": "India",
+      "region": "Sikkim",
+      "regionType": "State",
+      "type": "State",
+      "location": "Eastern Himalaya, north-east India",
+      "intro": "A small Himalayan state of monasteries, high passes and mountain rivers.",
+      "about": "Sikkim sits between Nepal, Bhutan and Tibet and is dominated by Kangchenjunga. Its rivers, including the Teesta, carve deep valleys that are popular for rafting.",
+      "attractions": [
+        "Gangtok",
+        "Tsomgo (Changu) Lake",
+        "Rumtek Monastery",
+        "Nathu La Pass",
+        "Yumthang Valley"
+      ],
+      "places": [
+        "Pelling",
+        "Lachung",
+        "Namchi",
+        "Ravangla"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "2007",
+        "note": "River rafting."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Kangchenjunga, on the Sikkim–Nepal border, is the third highest mountain in the world.",
+        "Sikkim was declared India's first fully organic state in 2016."
+      ],
+      "bestTime": "March to May and October to early December; the monsoon brings landslides on mountain roads.",
+      "travelInfo": [
+        "Some areas (for example near the Nathu La and in North Sikkim) need special permits. Check current rules before travelling.",
+        "Nearest railhead is New Jalpaiguri; the nearest airports are Pakyong and Bagdogra."
+      ],
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "dandeli",
+      "name": "Dandeli",
+      "country": "India",
+      "region": "Karnataka",
+      "regionType": "State",
+      "type": "Town",
+      "location": "Uttara Kannada district, Western Ghats",
+      "intro": "A forest town on the Kali River, known for rafting and birdlife.",
+      "about": "Dandeli lies in the dense forests of the Western Ghats and is the base for the Dandeli–Anshi Tiger Reserve. The Kali River is used for white-water rafting and other river activities.",
+      "attractions": [
+        "Kali River",
+        "Dandeli Wildlife Sanctuary",
+        "Syntheri Rocks",
+        "Kavala Caves"
+      ],
+      "places": [
+        "Supa",
+        "Anshi",
+        "Ulavi"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "2009",
+        "note": "River rafting."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The area is known for birdlife, including hornbills."
+      ],
+      "bestTime": "October to February is pleasant; river activities depend on water levels, so check with operators.",
+      "travelInfo": [
+        "Hubballi-Dharwad and Belagavi are the nearest larger cities."
+      ],
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "coorg",
+      "name": "Coorg (Kodagu)",
+      "country": "India",
+      "region": "Karnataka",
+      "regionType": "State",
+      "type": "Region",
+      "location": "Western Ghats, Karnataka",
+      "intro": "Misty hills, coffee estates and rivers in the Western Ghats.",
+      "about": "Coorg, officially Kodagu, is a hill district known for coffee plantations, spice estates and the distinct Kodava culture. Madikeri is the main town.",
+      "attractions": [
+        "Abbey Falls",
+        "Raja's Seat, Madikeri",
+        "Dubare Elephant Camp",
+        "Talacauvery",
+        "Namdroling Monastery, Bylakuppe"
+      ],
+      "places": [
+        "Nagarhole National Park",
+        "Virajpet",
+        "Kushalnagar"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "2005",
+        "note": "River rafting."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Coorg is one of India's major coffee-growing regions."
+      ],
+      "bestTime": "October to March for clear weather; June to September for the green monsoon landscape.",
+      "travelInfo": [
+        "Mountain roads can be slow in heavy rain."
+      ],
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "karwar",
+      "name": "Karwar",
+      "country": "India",
+      "region": "Karnataka",
+      "regionType": "State",
+      "type": "Town",
+      "location": "Uttara Kannada coast, Karnataka",
+      "intro": "A quiet port town where the Kali River meets the Arabian Sea.",
+      "about": "Karwar is a coastal town with beaches, small islands and a naval presence. It is close to the Goa border and makes a calm base for the Karnataka coast.",
+      "attractions": [
+        "Rabindranath Tagore Beach",
+        "Devbagh Beach",
+        "Kurumgad Island",
+        "Sadashivgad Fort"
+      ],
+      "places": [
+        "Gokarna",
+        "Anjediva Island",
+        "Dandeli"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "2005",
+        "note": "Kayaking."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Karwar is one of the northernmost towns on the Karnataka coast, near the Goa border."
+      ],
+      "bestTime": "October to March; the coast gets very heavy rain from June to September.",
+      "travelInfo": [
+        "Karwar has its own railway station on the Konkan line."
+      ],
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "valley-of-flowers",
+      "name": "Valley of Flowers",
+      "country": "India",
+      "region": "Uttarakhand",
+      "regionType": "State",
+      "type": "National park",
+      "location": "Chamoli district, Garhwal Himalaya",
+      "intro": "A high-altitude valley that blooms with alpine flowers after the monsoon.",
+      "about": "Valley of Flowers National Park is part of the UNESCO-listed Nanda Devi and Valley of Flowers National Parks. It is reached on foot from Ghangaria, itself a trek from Govindghat.",
+      "attractions": [
+        "The valley floor in bloom",
+        "Pushpawati River",
+        "Ghangaria base camp",
+        "Hemkund Sahib (nearby)"
+      ],
+      "places": [
+        "Joshimath",
+        "Badrinath",
+        "Auli"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "August 2009",
+        "note": "Visited in August 2009."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The valley was brought to wider attention by the mountaineer Frank Smythe, who visited in 1931.",
+        "The park is open only for part of the year, roughly June to October."
+      ],
+      "bestTime": "July to mid-September, when the bloom is at its best.",
+      "travelInfo": [
+        "Entry needs a permit and fee; check current rules and trail conditions before planning."
+      ],
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "thar-desert",
+      "name": "Thar Desert",
+      "country": "India",
+      "region": "Rajasthan",
+      "regionType": "State",
+      "type": "Desert",
+      "location": "Western Rajasthan",
+      "intro": "India's great sand desert, with dunes, forts and long clear nights.",
+      "about": "The Thar Desert spreads across western Rajasthan and into Pakistan. Dune areas near Jaisalmer and Bikaner are popular for desert camps.",
+      "attractions": [
+        "Sam Sand Dunes (Jaisalmer)",
+        "Jaisalmer Fort",
+        "Khuri",
+        "Desert National Park"
+      ],
+      "places": [
+        "Jodhpur",
+        "Bikaner",
+        "Pokhran"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Camping in the desert near Jaisalmer."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The Thar is often described as one of the most densely populated deserts in the world."
+      ],
+      "bestTime": "October to February; summers are extremely hot.",
+      "travelInfo": [
+        "Desert nights can be cold in winter; carry layers."
+      ],
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Year not given."
+    },
+    {
+      "id": "rishikesh",
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "regionType": "State",
+      "type": "Town",
+      "location": "Ganga valley, Himalayan foothills",
+      "intro": "A river town where the Ganga leaves the mountains.",
+      "about": "Rishikesh is known for yoga, riverside temples and the white-water stretches of the Ganga upstream of the town.",
+      "attractions": [
+        "Laxman Jhula and Ram Jhula",
+        "Triveni Ghat evening aarti",
+        "Neelkanth Mahadev Temple",
+        "Beatles Ashram (Chaurasi Kutia)"
+      ],
+      "places": [
+        "Haridwar",
+        "Devprayag",
+        "Mussoorie"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "White-water rafting."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Rishikesh is often called the yoga capital of the world."
+      ],
+      "bestTime": "September to November and February to May. Rafting is generally paused in the monsoon.",
+      "travelInfo": [
+        "Rafting is regulated; use licensed operators and follow current river rules."
+      ],
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "alleppey",
+      "name": "Alleppey (Alappuzha)",
+      "country": "India",
+      "region": "Kerala",
+      "regionType": "State",
+      "type": "Town",
+      "location": "Kerala backwaters",
+      "intro": "The gateway to the Kerala backwaters and their houseboats.",
+      "about": "Alappuzha sits on a network of canals, lagoons and lakes linked to Vembanad Lake. The traditional rice-barge houseboats, kettuvallams, now cruise these backwaters.",
+      "attractions": [
+        "Backwater houseboat cruise",
+        "Alappuzha Beach",
+        "Marari Beach",
+        "Krishnapuram Palace"
+      ],
+      "places": [
+        "Kuttanad",
+        "Kumarakom",
+        "Pathiramanal Island"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Sunset from a houseboat on the backwaters."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Kuttanad, near Alappuzha, is one of the few places in the world where farming is done below sea level.",
+        "The Nehru Trophy Boat Race is held on Punnamada Lake each August."
+      ],
+      "bestTime": "November to February.",
+      "travelInfo": [
+        "Houseboats are priced by cabin and route; confirm inclusions in advance."
+      ],
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "manali",
+      "name": "Manali",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "regionType": "State",
+      "type": "Town",
+      "location": "Kullu Valley, Beas River",
+      "intro": "A mountain town in the Kullu Valley, the start of the road to Leh.",
+      "about": "Manali lies at about 2,000 m on the Beas River and is the southern gateway for the Manali–Leh Highway. The valley is known for natural hot springs.",
+      "attractions": [
+        "Hadimba Temple",
+        "Old Manali",
+        "Solang Valley",
+        "Vashisht (hot springs)"
+      ],
+      "places": [
+        "Rohtang Pass",
+        "Naggar",
+        "Manikaran"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "2003",
+        "note": "Hot springs."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Manali is the start of the Manali–Leh Highway, which is open only in summer."
+      ],
+      "bestTime": "March to June for mild weather; December to February for snow.",
+      "travelInfo": [
+        "Rohtang Pass access is regulated; check current permit rules."
+      ],
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "ladakh",
+      "name": "Leh and Ladakh",
+      "country": "India",
+      "region": "Ladakh",
+      "regionType": "Union Territory",
+      "type": "Region",
+      "location": "Trans-Himalaya, northern India",
+      "intro": "A high cold desert of monasteries, passes and changing lakes.",
+      "about": "Leh, at about 3,500 m, is the main town of Ladakh. Around it lie monasteries, high passes and lakes such as Pangong Tso and Tso Moriri.",
+      "attractions": [
+        "Leh Palace",
+        "Shanti Stupa",
+        "Thiksey and Hemis monasteries",
+        "Pangong Tso",
+        "Nubra Valley"
+      ],
+      "places": [
+        "Tso Moriri",
+        "Khardung La",
+        "Alchi"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "2003",
+        "note": "Hot springs; lakes that change colour."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Ladakh became a separate Union Territory in 2019.",
+        "Several lakes appear to shift colour through the day."
+      ],
+      "bestTime": "May to September, when the roads are open.",
+      "travelInfo": [
+        "Rest and acclimatise on arrival to reduce the risk of altitude sickness.",
+        "Some areas need permits; check current rules."
+      ],
+      "featured": true,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Page lists 'Hot Springs (2003 Manali, Leh)' and 'changing colours of lakes in Ladakh' with no year or lake names for the latter."
+    },
+    {
+      "id": "agra",
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "regionType": "State",
+      "type": "City",
+      "location": "Banks of the Yamuna, Uttar Pradesh",
+      "intro": "The city of the Taj Mahal.",
+      "about": "The Taj Mahal was commissioned by Shah Jahan in 1632 for Mumtaz Mahal and is a UNESCO World Heritage Site. Agra also holds the Mughal fort and nearby Fatehpur Sikri.",
+      "attractions": [
+        "Taj Mahal",
+        "Agra Fort",
+        "Itimad-ud-Daulah",
+        "Mehtab Bagh"
+      ],
+      "places": [
+        "Fatehpur Sikri",
+        "Sikandra",
+        "Mathura"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Sunrise at the Taj Mahal."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The Taj Mahal is normally closed to general visitors on Fridays."
+      ],
+      "bestTime": "October to March.",
+      "travelInfo": [
+        "Book entry in advance and check opening hours, especially for a sunrise visit."
+      ],
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "goa",
+      "name": "Goa",
+      "country": "India",
+      "region": "Goa",
+      "regionType": "State",
+      "type": "State",
+      "location": "West coast of India",
+      "intro": "Beaches, old churches and a Portuguese-era past on India's west coast.",
+      "about": "Goa was a Portuguese colony until 1961. Its churches, forts and food reflect that history alongside long beaches and inland waterfalls.",
+      "attractions": [
+        "Basilica of Bom Jesus, Old Goa",
+        "Fort Aguada",
+        "Fontainhas, Panjim",
+        "Dudhsagar Falls"
+      ],
+      "places": [
+        "Gokarna",
+        "Karwar",
+        "Palolem"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Destination of the Bangalore to Goa road trip."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The churches and convents of Old Goa are a UNESCO World Heritage Site."
+      ],
+      "bestTime": "November to February; the monsoon (June to September) is quiet and green.",
+      "travelInfo": [
+        "Bangalore to Goa is roughly 550–600 km by road depending on the route."
+      ],
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Year of the Bangalore to Goa road trip not given."
+    },
+    {
+      "id": "nilgiris",
+      "name": "Nilgiri Mountain Railway",
+      "country": "India",
+      "region": "Tamil Nadu",
+      "regionType": "State",
+      "type": "Railway",
+      "location": "Mettupalayam to Ooty, Nilgiri Hills",
+      "intro": "A heritage rack railway climbing from the plains to Ooty.",
+      "about": "The Nilgiri Mountain Railway runs about 46 km from Mettupalayam through Coonoor to Udhagamandalam (Ooty). Part of the Mountain Railways of India UNESCO listing, it uses a rack-and-pinion system on its steepest section.",
+      "attractions": [
+        "Mettupalayam to Coonoor rack section",
+        "Coonoor",
+        "Ooty station"
+      ],
+      "places": [
+        "Ooty",
+        "Coonoor",
+        "Kotagiri"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Mountain railway journey."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The line reached Ooty in 1908."
+      ],
+      "bestTime": "October to June; the hills are wet in the monsoon.",
+      "travelInfo": [
+        "Tickets are limited; reserve in advance and check the current timetable."
+      ],
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Page lists the railway with no year."
+    },
+    {
+      "id": "shimla",
+      "name": "Shimla and the Kalka–Shimla Railway",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "regionType": "State",
+      "type": "Railway",
+      "location": "Kalka (Haryana) to Shimla (Himachal Pradesh)",
+      "intro": "A narrow-gauge railway climbing to the old summer capital.",
+      "about": "The Kalka–Shimla Railway covers about 96 km, with more than 100 tunnels and many bridges. It is part of the Mountain Railways of India UNESCO listing and opened in 1903.",
+      "attractions": [
+        "Kalka–Shimla Railway",
+        "The Ridge and Mall Road, Shimla",
+        "Christ Church",
+        "Viceregal Lodge"
+      ],
+      "places": [
+        "Kufri",
+        "Mashobra",
+        "Chail"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Mountain railway journey."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Kalka lies in Haryana; Shimla is the capital of Himachal Pradesh."
+      ],
+      "bestTime": "March to June for mild weather; December to February for snow.",
+      "travelInfo": [
+        "Reserve train seats early and check the current timetable."
+      ],
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Page lists the railway with no year."
+    },
+    {
+      "id": "bangkok",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "region": "Bangkok",
+      "regionType": "Capital",
+      "type": "City",
+      "location": "Chao Phraya River, central Thailand",
+      "intro": "A river capital of palaces, temples and markets.",
+      "about": "Bangkok's historic core lies along the Chao Phraya River. Canals once made it a city of floating markets, and some still operate in and around it.",
+      "attractions": [
+        "Grand Palace",
+        "Wat Pho",
+        "Wat Arun",
+        "Chatuchak Weekend Market"
+      ],
+      "places": [
+        "Ayutthaya",
+        "Damnoen Saduak",
+        "Amphawa"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "2007",
+        "note": "Floating market. Undersea walking and parasailing in Thailand the same year."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Bangkok's full ceremonial name is among the longest place names in the world."
+      ],
+      "bestTime": "November to February is the coolest and driest season.",
+      "travelInfo": [
+        "Entry rules change; check current visa and entry requirements for your passport."
+      ],
+      "featured": true,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Page says 'Floating Market in Bangkok (Thailand-2007)'. Location of undersea walking and parasailing within Thailand is not given."
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "country": "Italy",
+      "region": "Lazio",
+      "regionType": "Capital",
+      "type": "City",
+      "location": "Lazio, central Italy",
+      "intro": "The Eternal City, where ancient ruins sit beside the Vatican.",
+      "about": "Rome holds two thousand years of layered history, from the Colosseum and Forum to Baroque fountains. Vatican City, the world's smallest sovereign state, lies inside the city.",
+      "attractions": [
+        "Trevi Fountain",
+        "Colosseum and Roman Forum",
+        "Pantheon",
+        "St Peter's Basilica and Vatican Museums"
+      ],
+      "places": [
+        "Tivoli",
+        "Ostia Antica",
+        "Castel Gandolfo"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "October 2001; June 2004",
+        "note": "Trevi Fountain and the Vatican."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The Trevi Fountain was completed in 1762; coins thrown into it are collected for charity.",
+        "Vatican City is the smallest sovereign state in the world."
+      ],
+      "bestTime": "April to June and September to October.",
+      "travelInfo": [
+        "Check current visiting rules and any ticketing for the Trevi Fountain and the Vatican."
+      ],
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "mount-etna",
+      "name": "Mount Etna",
+      "country": "Italy",
+      "region": "Sicily",
+      "regionType": "Region",
+      "type": "Volcano",
+      "location": "East coast of Sicily",
+      "intro": "Europe's most active volcano, rising above Catania.",
+      "about": "Mount Etna is a UNESCO World Heritage volcano in eastern Sicily. Its height changes with eruptions, and activity is monitored by the Italian volcanology institute.",
+      "attractions": [
+        "Summit craters (guided)",
+        "Rifugio Sapienza",
+        "Silvestri Craters"
+      ],
+      "places": [
+        "Catania",
+        "Taormina",
+        "Alcantara Gorge"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "June 2004",
+        "note": "Visited an active volcano."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Etna is among the most active volcanoes in the world."
+      ],
+      "bestTime": "May to October for access; check current activity before any excursion.",
+      "travelInfo": [
+        "Higher areas are restricted according to volcanic activity; use authorised guides and check current advisories."
+      ],
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "country": "United Kingdom",
+      "region": "England",
+      "regionType": "Capital",
+      "type": "City",
+      "location": "Thames Valley, England",
+      "intro": "A river capital of palaces, museums and parks.",
+      "about": "London combines royal ceremony, free national museums and large parks. The Changing of the Guard takes place at Buckingham Palace on set days.",
+      "attractions": [
+        "Buckingham Palace",
+        "Tower of London",
+        "British Museum",
+        "Westminster and Big Ben"
+      ],
+      "places": [
+        "Greenwich",
+        "Kew Gardens",
+        "Windsor"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "August 2004",
+        "note": "Changing of the Guard."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The Changing of the Guard does not take place every day; check the schedule."
+      ],
+      "bestTime": "May to September for milder weather.",
+      "travelInfo": [
+        "Check current entry requirements for your passport."
+      ],
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "country": "France",
+      "region": "Île-de-France",
+      "regionType": "Capital",
+      "type": "City",
+      "location": "Seine valley, northern France",
+      "intro": "A city of cathedrals, boulevards and museums on the Seine.",
+      "about": "Notre-Dame de Paris, begun in 1163, stands on the Île de la Cité. It was damaged by fire in 2019 and reopened in December 2024.",
+      "attractions": [
+        "Notre-Dame de Paris",
+        "Sainte-Chapelle",
+        "Louvre",
+        "Eiffel Tower"
+      ],
+      "places": [
+        "Versailles",
+        "Giverny",
+        "Montmartre"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "2004",
+        "note": "Visited Notre-Dame Cathedral."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Notre-Dame is one of the best-known examples of French Gothic architecture."
+      ],
+      "bestTime": "April to June and September to October.",
+      "travelInfo": [
+        "Check opening hours and booking rules for major sites."
+      ],
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "french-riviera",
+      "name": "French Riviera",
+      "country": "France",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "regionType": "Region",
+      "type": "Coast",
+      "location": "Mediterranean coast, south-east France",
+      "intro": "The Côte d'Azur: pebble beaches, hill villages and long summer evenings.",
+      "about": "The Riviera runs along the Mediterranean from near Toulon to the Italian border, with towns such as Nice, Antibes and Menton.",
+      "attractions": [
+        "Promenade des Anglais, Nice",
+        "Old Antibes",
+        "Menton",
+        "Èze village"
+      ],
+      "places": [
+        "Cannes",
+        "Saint-Paul-de-Vence",
+        "Monaco"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Summer on the French Riviera."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The name Côte d'Azur was popularised by a book of 1887."
+      ],
+      "bestTime": "May to June and September; July and August are busiest.",
+      "travelInfo": [
+        "Book accommodation early for summer."
+      ],
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "melbourne",
+      "name": "Melbourne",
+      "country": "Australia",
+      "region": "Victoria",
+      "regionType": "State capital",
+      "type": "City",
+      "location": "Port Phillip Bay, Victoria",
+      "intro": "A coastal city known for its laneways, coffee and bay.",
+      "about": "Melbourne sits on Port Phillip Bay in the state of Victoria. Day trips reach the Great Ocean Road, Phillip Island and the Mornington Peninsula.",
+      "attractions": [
+        "Federation Square",
+        "Royal Botanic Gardens",
+        "Queen Victoria Market",
+        "Laneways of the CBD"
+      ],
+      "places": [
+        "Mornington Peninsula",
+        "Phillip Island",
+        "Great Ocean Road"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Diving on the Great Ocean Road, Victoria."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Melbourne's weather is changeable; layers help."
+      ],
+      "bestTime": "March to May and September to November.",
+      "travelInfo": [
+        "Check current visa and entry requirements for your passport."
+      ],
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Year not given."
+    },
+    {
+      "id": "great-ocean-road",
+      "name": "Great Ocean Road",
+      "country": "Australia",
+      "region": "Victoria",
+      "regionType": "State capital",
+      "type": "Coastal road",
+      "location": "South-west coast of Victoria",
+      "intro": "A coastal road along Victoria's southern shore.",
+      "about": "The Great Ocean Road runs about 240 km along the south-west coast of Victoria and was built by returned soldiers as a memorial to those killed in the First World War. It passes surf beaches, rainforest and limestone sea stacks.",
+      "attractions": [
+        "Twelve Apostles",
+        "Bells Beach",
+        "Loch Ard Gorge",
+        "Otway National Park"
+      ],
+      "places": [
+        "Torquay",
+        "Apollo Bay",
+        "Port Campbell",
+        "Melbourne"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Diving."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Construction ran from 1919 to 1932."
+      ],
+      "bestTime": "December to April for warm weather; water is cold, so check exposure suits for diving.",
+      "travelInfo": [
+        "Allow a full day or more from Melbourne; the road is winding and traffic can be slow.",
+        "Check conditions and use licensed operators for diving."
+      ],
+      "featured": true,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Year not given."
+    },
+    {
+      "id": "tasman-peninsula",
+      "name": "Tasman Peninsula",
+      "country": "Australia",
+      "region": "Tasmania",
+      "regionType": "Region",
+      "type": "Peninsula",
+      "location": "South-east Tasmania",
+      "intro": "Sea cliffs, convict history and boat trips along a wild coast.",
+      "about": "The Tasman Peninsula holds the Port Arthur Historic Site, part of the UNESCO Australian Convict Sites, and some of Tasmania's highest sea cliffs. Boat trips run along the coast.",
+      "attractions": [
+        "Port Arthur Historic Site",
+        "Tasman Arch and Devil's Kitchen",
+        "Remarkable Cave",
+        "Cape Hauy walk"
+      ],
+      "places": [
+        "Eaglehawk Neck",
+        "Richmond",
+        "Hobart"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "",
+        "note": "Speed boat trip."
+      },
+      "ourExperience": "",
+      "facts": [
+        "The cliffs here are among the tallest sea cliffs in Australia."
+      ],
+      "bestTime": "December to March; October to April is also pleasant.",
+      "travelInfo": [
+        "Sea conditions affect boat trips; book flexible dates."
+      ],
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "No year given on the page."
+    },
+    {
+      "id": "keukenhof",
+      "name": "Keukenhof",
+      "country": "Netherlands",
+      "region": "South Holland",
+      "regionType": "Region",
+      "type": "Garden",
+      "location": "Lisse, South Holland",
+      "intro": "A spring garden of millions of tulips and other bulbs.",
+      "about": "Keukenhof opens for only a few weeks each spring. It is surrounded by the bulb fields of the Dutch Bollenstreek.",
+      "attractions": [
+        "Tulip displays",
+        "Pavilions of flowering bulbs",
+        "Bulb fields outside the park"
+      ],
+      "places": [
+        "Lisse",
+        "Leiden",
+        "Haarlem"
+      ],
+      "photos": [],
+      "visited": {
+        "when": "April–May 2025",
+        "note": "Visited during the tulip season."
+      },
+      "ourExperience": "",
+      "facts": [
+        "Millions of bulbs are planted by hand each year.",
+        "The park opens for about eight weeks in spring."
+      ],
+      "bestTime": "Late March to mid-May; peak tulips are typically mid-April.",
+      "travelInfo": [
+        "Tickets are usually timed and best booked in advance."
+      ],
+      "featured": true,
+      "added": "2026-12-09"
+    }
+  ]
+}

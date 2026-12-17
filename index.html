@@ -1,195 +1,63 @@
----
-layout: default
-description: Personal travel stories and quiet trails, written to guide slow journeys
-title: Home
-id: home
-frontpage: true
----
-<!-- about -->
-<section class="about py-5">
-  <div class="container py-lg-5 py-sm-4">
-    <div class="row align-items-center">
-
-      <div class="col-lg-6 about-left">
-        <h3 class="mt-lg-3">
-          This is not just about places. <strong>It’s about how they stay with us.</strong>
-        </h3>
-
-        <p class="mt-4">
-          I don’t travel to tick off destinations or follow perfect plans.
-          I travel to notice — the breeze on a quiet road, a meal shared with strangers,
-          the pauses between places that rarely make it to maps.
-        </p>
-
-        <p class="mt-3">
-          <strong>The Secret Trails</strong> is where I leave these experiences behind,
-          written as gentle guides for those who want to walk slowly,
-          wander without pressure, and travel beyond the obvious.
-        </p>
-
-        <p class="mt-3">
-          Start anywhere. Read slowly. Walk these trails in your own way.
-        </p>
-      </div>
-
-      <div class="col-lg-6 about-right text-lg-right mt-lg-0 mt-5">
-        <img
-          src="images/about.jpg"
-          alt="Quiet moments from the road"
-          class="img-fluid abt-image"
-        />
-      </div>
-
-    </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Secret Trails | Every place leaves a story</title>
+<meta name="description" content="A personal travel archive of destinations we have visited, experiences we have lived, and practical travel tips and packing checklists.">
+<meta property="og:title" content="The Secret Trails | Every place leaves a story">
+<meta property="og:description" content="A personal travel archive of destinations we have visited, experiences we have lived, and practical travel tips and packing checklists.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thesecrettrails.com/images/hero.jpg">
+<meta name="theme-color" content="#3b4d3a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-nav="index.html">
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <h1>The Secret Trails</h1>
+    <p class="tag">Every place leaves a story.</p>
+    <p class="lead">A collection of destinations we've explored, journeys we've taken and experiences that have stayed with us.</p>
+    <div class="btns"><a class="btn" href="destinations.html">Explore destinations</a><a class="btn ghost" href="travel-tips.html">Travel tips</a></div>
   </div>
 </section>
-<!-- //about -->
 
-<!-- how to book -> repurposed as 'how it started' -->
-<section class="book py-5">
-  <div class="container py-lg-5 py-sm-3">
-    <h2 class="heading text-capitalize text-center">How to Walk These Trails</h2>
-    <div class="row mt-5 text-center">
-      <div class="col-lg-4 col-sm-6">
-        <div class="grid-info">
-          <div class="icon">
-            <span class="fa fa-map-signs"></span>
-          </div>
-          <h4>Choose a Mood</h4>
-<p class="mt-3">
-  Quiet roads, rain-soaked evenings, long walks, or shared conversations.
-</p>
-
-        </div>
-      </div>
-      <div class="col-lg-4 col-sm-6 mt-sm-0 mt-5">
-        <div class="grid-info">
-          <div class="icon">
-            <span class="fa fa-calendar"></span>
-          </div>
-         <h4>Read the Trail</h4>
-<p class="mt-3">
-  Each story leaves cues — where to pause, walk, eat, or simply sit.
-</p>
-
-        </div>
-      </div>
-      <div class="col-lg-4 col-sm-6 mt-lg-0 mt-5">
-        <div class="grid-info">
-          <div class="icon">
-            <span class="fa fa-heart"></span>
-          </div>
-          <h4>Walk It Your Way</h4>
-<p class="mt-3">
-  No checklists. No rush. These are guides, not itineraries.
-</p>
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Explore destinations</h2><p class="sub-tag">Places we've been.</p></div><a href="destinations.html">All destinations →</a></div>
+    <div class="tabs" role="tablist" aria-label="Region">
+      <button class="tab" role="tab" data-tab="india" aria-selected="true">India</button>
+      <button class="tab" role="tab" data-tab="intl" aria-selected="false">International</button>
     </div>
-      </div>
-    </div>
+    <div class="grid" id="dest-grid" aria-live="polite"></div>
   </div>
 </section>
-<!-- //how it started -->
 
-<!-- tour packages -> renamed as 'Featured Stories' -->
-<section class="packages py-5">
-  <div class="container py-lg-4 py-sm-3">
-    <h3 class="heading text-capitalize text-center">
-  Trails You Can Walk
-</h3>
-
-<p class="text mt-2 mb-5 text-center">
-  These aren’t highlights — they’re moments you can step into.
-</p>
-
-    <div class="row">
-      <!-- You can repeat this block with actual locations or change titles -->
-      <div class="col-lg-3 col-sm-6">
-        <div class="image-tour position-relative">
-          <img src="images/p1.jpg" alt="" class="img-fluid" />
-          <p><span class="fa fa-map-marker"></span> <span>Tasmania</span></p>
-        </div>
-        <div class="package-info">
-          <a href="trails/tasmania-east-coast.html" class="trail-link">
-  Walk this trail →
-</a>
-
-          <h5 class="my-2">East Coast Drive</h5>
-          <p class="">Sunrises, solitude, and stretches of coastline that made me stop and stare.</p>
-        </div>
-      </div>
-      <div class="col-lg-3 col-sm-6">
-        <div class="image-tour position-relative">
-          <img src="images/p4.jpg" alt="" class="img-fluid" />
-          <p><span class="fa fa-map-marker"></span> <span>India</span></p>
-        </div>
-        <div class="package-info">
-          <h5 class="my-2">Valley Of Flowers</h5>
-          <p class="">A riot of colors and a gentle reminder that nature doesn’t rush, yet everything blooms.</p>
-        </div>
-      </div>
-      <!-- Add more stories as needed -->
-    </div>
+<section class="block alt">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Experiences</h2><p class="sub-tag">Experiences we've lived.</p></div><a href="experiences.html">All experiences →</a></div>
+    <div class="tiles" id="exp-tiles"></div>
   </div>
 </section>
-<!-- //featured stories -->
 
-<!-- inspiration / tips -->
-<section class="text-content">
-  <div class="overlay-inner py-5">
-    <div class="container py-md-3">
-      <div class="test-info">
-        <h4 class="tittle">Planning, Without Overplanning</h4>
-        <p class="mt-3">
-          Travel with a child or elderly parent? First time solo? Lost while navigating public transport?
-          I've been there. I’m sharing what worked for me — not as rules, but as friendly suggestions.
-        </p>
-        <div class="text-left mt-4">
-             <a href="trails.html">Read these notes →</a>
-
-        </div>
-      </div>
-    </div>
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Travel tips</h2><p>Packing checklists and preparation guides you can tick off.</p></div><a href="travel-tips.html">All guides →</a></div>
+    <ul class="guide-list" id="tip-list"></ul>
   </div>
 </section>
-<!-- //inspiration -->
 
-<!-- destinations section -->
-<section class="destinations py-5" id="destinations">
-  <div class="container py-xl-5 py-lg-3">
-    <h3 class="heading text-capitalize text-center"> Places That Stayed With Me</h3>
-    <p class="text mt-2 mb-5 text-center">Some well-known, some hidden gems. Each left a mark.</p>
-    <div class="row inner-sec-destination">
-<a href="stories.html?country=india">
-      <div class="col-md-3 col-sm-6 col-6 destinations-grids text-center">
-        <h4 class="destination mb-3">India</h4>
-        <div class="image-position position-relative">
-          <img src="images/china.jpg" class="img-fluid" alt="">
-        </div>
-        <div class="destinations-info">
-          <div class="caption mb-lg-3">
-            <h4>Slow mornings, long trains, quiet detours</h4>
-
-          </div>
-        </div>
-      </div>
-</a>
-<a href="stories.html?country=india">
-  
-      <div class="col-md-3 col-sm-6 col-6 destinations-grids text-center">
-        <h4 class="destination mb-3">Australia</h4>
-        <div class="image-position position-relative">
-          <img src="images/malaysia.jpg" class="img-fluid" alt="">
-        </div>
-        <div class="destinations-info">
-          <div class="caption mb-lg-3">
-            <h4>Endless roads, coastal silence, time stretching</h4>
-
-          </div>
-        </div>
-      </div>
-  </a>
-      <!-- Add more destinations -->
-    </div>
+<section class="block alt">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Recently added</h2><p class="sub-tag">Trails worth remembering.</p></div></div>
+    <div class="grid" id="recent-grid"></div>
   </div>
 </section>
-<!-- //destinations -->
+</main>
+<noscript><p class="wrap">This site needs JavaScript to load its content.</p></noscript>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

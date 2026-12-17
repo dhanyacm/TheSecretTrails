@@ -1,0 +1,1070 @@
+{
+  "_note": "Add a guide by copying an entry. 'checklist' gives tick-off sections; 'tips' gives short bullets.",
+  "groups": [
+    {
+      "id": "packing",
+      "name": "Packing guides",
+      "description": "Tick-off checklists for different kinds of trip."
+    },
+    {
+      "id": "essentials",
+      "name": "Travel essentials",
+      "description": "What to carry and why."
+    },
+    {
+      "id": "preparation",
+      "name": "Travel preparation",
+      "description": "Planning, booking and getting ready."
+    },
+    {
+      "id": "special",
+      "name": "Special travel guides",
+      "description": "For particular kinds of journey."
+    },
+    {
+      "id": "habits",
+      "name": "Habits and practical advice",
+      "description": "Small things that make travel easier."
+    }
+  ],
+  "guides": [
+    {
+      "id": "general-packing",
+      "group": "packing",
+      "title": "General travel packing checklist",
+      "summary": "The base list that most trips start from.",
+      "officialCheck": true,
+      "featured": true,
+      "checklist": [
+        {
+          "heading": "Documents and money",
+          "items": [
+            "Passport (valid for the period required by your destination)",
+            "Visas or e-visas, printed and saved offline",
+            "Tickets and booking confirmations",
+            "Accommodation details and addresses",
+            "Travel insurance policy details",
+            "Primary and backup payment cards",
+            "Some local cash"
+          ]
+        },
+        {
+          "heading": "Clothing",
+          "items": [
+            "Tops for the number of days plus one",
+            "Bottoms and a light layer",
+            "Underwear and socks",
+            "Sleepwear",
+            "Comfortable walking shoes",
+            "Hat or cap"
+          ]
+        },
+        {
+          "heading": "Toiletries and health",
+          "items": [
+            "Regular medicines in original packaging, with prescriptions",
+            "Basic first-aid kit",
+            "Pain relief and rehydration salts",
+            "Sunscreen and insect repellent",
+            "Hand sanitiser and wipes",
+            "Toothbrush and toothpaste",
+            "Soap, shampoo, deodorant"
+          ]
+        },
+        {
+          "heading": "Electronics",
+          "items": [
+            "Phone and charger",
+            "Power bank (check airline rules)",
+            "Travel adapter",
+            "Earphones"
+          ]
+        },
+        {
+          "heading": "Extras",
+          "items": [
+            "Reusable water bottle",
+            "Day bag",
+            "Small lock",
+            "Pen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international-packing",
+      "group": "packing",
+      "title": "International travel packing",
+      "summary": "For trips that cross borders.",
+      "officialCheck": true,
+      "featured": true,
+      "checklist": [
+        {
+          "heading": "Before you leave",
+          "items": [
+            "Passport validity checked",
+            "Visa requirements checked",
+            "Flight tickets confirmed",
+            "Accommodation confirmed",
+            "Travel insurance arranged",
+            "Local currency arranged",
+            "International connectivity arranged (roaming or eSIM)",
+            "Medicines packed",
+            "Travel adapter packed",
+            "Offline maps downloaded",
+            "Emergency contacts saved"
+          ]
+        },
+        {
+          "heading": "Carry-on essentials",
+          "items": [
+            "Passport and boarding pass",
+            "Wallet and cards",
+            "Phone and power bank",
+            "Medicines for the journey",
+            "Change of clothes",
+            "Pen for forms"
+          ]
+        },
+        {
+          "heading": "Documents backup",
+          "items": [
+            "Digital copies of passport and visa",
+            "Printed copy of itinerary",
+            "Insurance helpline number"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic-packing",
+      "group": "packing",
+      "title": "Domestic travel packing",
+      "summary": "A lighter list for trips within your own country.",
+      "officialCheck": false,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Essentials",
+          "items": [
+            "Photo ID",
+            "Tickets or booking confirmations",
+            "Payment cards and some cash",
+            "Phone and charger",
+            "Medicines",
+            "Water bottle"
+          ]
+        },
+        {
+          "heading": "Clothing",
+          "items": [
+            "Clothes for the climate",
+            "Comfortable footwear",
+            "Light layer",
+            "Rain protection if needed"
+          ]
+        },
+        {
+          "heading": "Extras",
+          "items": [
+            "Power bank",
+            "Snacks",
+            "Day bag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weekend-packing",
+      "group": "packing",
+      "title": "Weekend trips",
+      "summary": "Pack in one small bag.",
+      "officialCheck": false,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Bag",
+          "items": [
+            "One small backpack or duffel"
+          ]
+        },
+        {
+          "heading": "Clothing",
+          "items": [
+            "Two tops",
+            "One bottom plus the pair you wear",
+            "Underwear and socks for the days",
+            "One light layer",
+            "Footwear that suits the activities"
+          ]
+        },
+        {
+          "heading": "Other",
+          "items": [
+            "ID and tickets",
+            "Phone and charger",
+            "Toiletries in small containers",
+            "Medicines",
+            "Water bottle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "long-vacation-packing",
+      "group": "packing",
+      "title": "Long vacations",
+      "summary": "Stay light, plan to do laundry.",
+      "officialCheck": true,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Clothing",
+          "items": [
+            "Mix-and-match tops",
+            "Two bottoms",
+            "Layers",
+            "Quick-dry underwear",
+            "Laundry detergent sheets",
+            "Comfortable shoes and a spare pair"
+          ]
+        },
+        {
+          "heading": "Documents and money",
+          "items": [
+            "Passport (valid for the period required by your destination)",
+            "Visas or e-visas, printed and saved offline",
+            "Tickets and booking confirmations",
+            "Accommodation details and addresses",
+            "Travel insurance policy details",
+            "ID card or driving licence",
+            "Emergency contacts written down and saved",
+            "Primary and backup payment cards",
+            "Some local cash",
+            "Small notes for tips and transport"
+          ]
+        },
+        {
+          "heading": "Health",
+          "items": [
+            "Regular medicines in original packaging, with prescriptions",
+            "Basic first-aid kit",
+            "Pain relief and rehydration salts",
+            "Sunscreen and insect repellent",
+            "Hand sanitiser and wipes"
+          ]
+        },
+        {
+          "heading": "Electronics",
+          "items": [
+            "Phone and charger",
+            "Power bank (check airline rules)",
+            "Travel adapter",
+            "Earphones",
+            "Charging cables"
+          ]
+        },
+        {
+          "heading": "Extras",
+          "items": [
+            "Packing cubes",
+            "Laundry bag",
+            "Small sewing kit",
+            "Day bag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mountain-trekking-packing",
+      "group": "packing",
+      "title": "Mountain and trekking trips",
+      "summary": "Layers, footwear and safety.",
+      "officialCheck": true,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Clothing",
+          "items": [
+            "Base layers",
+            "Insulating fleece or down layer",
+            "Waterproof shell",
+            "Trekking trousers",
+            "Warm hat and gloves",
+            "Sun hat",
+            "Wool or technical socks"
+          ]
+        },
+        {
+          "heading": "Footwear and gear",
+          "items": [
+            "Broken-in trekking shoes",
+            "Trekking poles",
+            "Headlamp with spare batteries",
+            "Backpack with rain cover",
+            "Water bottle or hydration bladder",
+            "Dry bags"
+          ]
+        },
+        {
+          "heading": "Safety and health",
+          "items": [
+            "First-aid kit",
+            "Medicines, including for altitude if advised by a doctor",
+            "Sunscreen and lip balm",
+            "Whistle",
+            "Offline maps and permits",
+            "Trail snacks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beach-packing",
+      "group": "packing",
+      "title": "Beach holidays",
+      "summary": "Sun, sand and water.",
+      "officialCheck": false,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Clothing",
+          "items": [
+            "Swimwear (two sets)",
+            "Cover-up",
+            "Light, quick-dry clothes",
+            "Hat and sunglasses",
+            "Sandals"
+          ]
+        },
+        {
+          "heading": "Beach gear",
+          "items": [
+            "Sunscreen (water-resistant)",
+            "Beach towel",
+            "Dry bag for phone and valuables",
+            "Reef-safe sun protection where required",
+            "Snorkel gear if you prefer your own"
+          ]
+        },
+        {
+          "heading": "Other",
+          "items": [
+            "After-sun lotion",
+            "Insect repellent",
+            "Reusable water bottle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "road-trip-packing",
+      "group": "packing",
+      "title": "Road trips",
+      "summary": "For a long drive.",
+      "officialCheck": true,
+      "featured": true,
+      "checklist": [
+        {
+          "heading": "Vehicle",
+          "items": [
+            "Driving licence and vehicle papers",
+            "Insurance documents",
+            "Spare tyre and tools checked",
+            "Jack and warning triangle",
+            "Jump leads",
+            "Fuel and fluid levels checked"
+          ]
+        },
+        {
+          "heading": "In the car",
+          "items": [
+            "Phone mount and car charger",
+            "Offline maps downloaded",
+            "Water and snacks",
+            "First-aid kit",
+            "Torch",
+            "Cash for tolls"
+          ]
+        },
+        {
+          "heading": "Comfort",
+          "items": [
+            "Neck cushion",
+            "Sunglasses",
+            "Playlist or podcasts",
+            "Wet wipes",
+            "Rubbish bag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "photography-packing",
+      "group": "packing",
+      "title": "Photography trips",
+      "summary": "Protecting and organising your gear.",
+      "officialCheck": false,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Camera gear",
+          "items": [
+            "Camera body and lenses",
+            "Spare batteries",
+            "Chargers",
+            "Memory cards (spares)",
+            "Lens cloth and blower",
+            "Tripod or small support"
+          ]
+        },
+        {
+          "heading": "Protection",
+          "items": [
+            "Padded camera bag",
+            "Rain cover",
+            "Silica gel packs",
+            "Dry bag"
+          ]
+        },
+        {
+          "heading": "Backup",
+          "items": [
+            "Card reader or laptop",
+            "Portable SSD or cloud backup plan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rainy-season-packing",
+      "group": "packing",
+      "title": "Rainy-season travel",
+      "summary": "For monsoon and showers.",
+      "officialCheck": false,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Clothing",
+          "items": [
+            "Waterproof jacket or poncho",
+            "Quick-dry clothes",
+            "Spare dry set of clothes",
+            "Sandals or waterproof shoes",
+            "Extra socks"
+          ]
+        },
+        {
+          "heading": "Gear",
+          "items": [
+            "Umbrella",
+            "Waterproof bag or dry bags",
+            "Phone pouch",
+            "Plastic bags for wet items"
+          ]
+        },
+        {
+          "heading": "Health",
+          "items": [
+            "Insect repellent",
+            "Medicines in dry pouches"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter-packing",
+      "group": "packing",
+      "title": "Winter travel",
+      "summary": "Layers for cold weather.",
+      "officialCheck": false,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Clothing",
+          "items": [
+            "Thermal base layers",
+            "Warm mid layer",
+            "Insulated outer jacket",
+            "Warm hat, gloves and scarf",
+            "Thick socks",
+            "Insulated waterproof shoes"
+          ]
+        },
+        {
+          "heading": "Other",
+          "items": [
+            "Lip balm and moisturiser",
+            "Sunglasses for snow glare",
+            "Hand warmers",
+            "Power bank (cold drains batteries)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-documents",
+      "group": "essentials",
+      "title": "Travel documents",
+      "summary": "Keep them together and backed up.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Keep originals in one pouch and carry them in hand luggage.",
+        "Take photos of passport, visa and tickets, and store them offline.",
+        "Check passport validity and blank pages well before travel.",
+        "Leave a copy with someone at home."
+      ]
+    },
+    {
+      "id": "passport-visa",
+      "group": "essentials",
+      "title": "Passport and visa preparation",
+      "summary": "Start early and rely on official sources.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Check the destination's official government or embassy website for visa rules.",
+        "Some countries require validity beyond the stay; check the exact rule.",
+        "Apply early; processing times vary.",
+        "Keep visa approval emails and QR codes saved offline.",
+        "Entry rules change; check again shortly before you travel."
+      ]
+    },
+    {
+      "id": "travel-insurance",
+      "group": "essentials",
+      "title": "Travel insurance",
+      "summary": "Know what you are covered for.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Compare medical, cancellation, baggage and delay cover.",
+        "Check exclusions for adventure activities and altitude.",
+        "Save the policy number and helpline offline.",
+        "Some destinations require proof of insurance; check official guidance."
+      ]
+    },
+    {
+      "id": "money-payments",
+      "group": "essentials",
+      "title": "Money and payment methods",
+      "summary": "Mix cards and a little cash.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Carry more than one card and keep them in separate places.",
+        "Tell your bank about foreign travel if required.",
+        "Check ATM and card fees before leaving.",
+        "Keep some cash for places that do not take cards.",
+        "Compare card payment in local currency versus your own."
+      ]
+    },
+    {
+      "id": "connectivity-esim",
+      "group": "essentials",
+      "title": "Mobile connectivity and eSIM",
+      "summary": "Staying connected abroad.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Check that your phone supports eSIM and is unlocked.",
+        "Compare roaming packs, local SIMs and travel eSIMs.",
+        "Download offline maps and translation packs.",
+        "Install eSIM before you travel if the provider allows it."
+      ]
+    },
+    {
+      "id": "chargers-adapters",
+      "group": "essentials",
+      "title": "Chargers and travel adapters",
+      "summary": "Plug types differ by country.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Check the plug type and voltage for each country.",
+        "A universal adapter with USB ports saves space.",
+        "Carry a short extension lead for crowded rooms.",
+        "Check airline rules for power banks."
+      ]
+    },
+    {
+      "id": "medicines-first-aid",
+      "group": "essentials",
+      "title": "Medicines and first-aid essentials",
+      "summary": "Pack for the common things.",
+      "officialCheck": true,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Basics",
+          "items": [
+            "Regular medicines in original packaging, with prescriptions",
+            "Basic first-aid kit",
+            "Pain relief and rehydration salts",
+            "Sunscreen and insect repellent",
+            "Hand sanitiser and wipes"
+          ]
+        },
+        {
+          "heading": "If needed",
+          "items": [
+            "Allergy medicine",
+            "Anti-diarrhoeal and antacid",
+            "Motion-sickness tablets",
+            "Blister plasters"
+          ]
+        }
+      ],
+      "tips": [
+        "Check that your medicines are legal in the destination.",
+        "Carry prescriptions and keep medicines in original packaging."
+      ]
+    },
+    {
+      "id": "toiletries",
+      "group": "essentials",
+      "title": "Toiletries and personal care",
+      "summary": "Small, leak-proof and sensible.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Use travel-size bottles and solid toiletries.",
+        "Pack liquids in a clear bag if flying.",
+        "Carry a spare toothbrush and any contact-lens items.",
+        "Keep a small towel or wipes."
+      ]
+    },
+    {
+      "id": "clothing-footwear",
+      "group": "essentials",
+      "title": "Clothing and footwear",
+      "summary": "Choose layers over single bulky items.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Pack clothes that mix and match.",
+        "Break in shoes before the trip.",
+        "Check cultural dress expectations for temples and religious sites.",
+        "Choose quick-dry fabrics where laundry may be limited."
+      ]
+    },
+    {
+      "id": "organisers-cubes",
+      "group": "essentials",
+      "title": "Travel organisers and packing cubes",
+      "summary": "Keep things findable.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Use packing cubes for clothes, a pouch for electronics and one for documents.",
+        "Keep a separate bag for dirty laundry.",
+        "Place heavy items near your back in a backpack."
+      ]
+    },
+    {
+      "id": "bags-backpacks",
+      "group": "essentials",
+      "title": "Day bags and backpacks",
+      "summary": "What to carry each day.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Choose a day bag with a front-zip or lockable pockets.",
+        "Carry water, a layer, sun protection, phone and power bank.",
+        "Keep valuables on your body or in the zipped inner pocket."
+      ]
+    },
+    {
+      "id": "photography-equipment",
+      "group": "essentials",
+      "title": "Photography equipment",
+      "summary": "Carry only what you will use.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Decide on one or two lenses for the trip.",
+        "Carry spare batteries and cards in separate pockets.",
+        "Back up photos each night.",
+        "Check airline rules for camera bags and batteries."
+      ]
+    },
+    {
+      "id": "planning-a-trip",
+      "group": "preparation",
+      "title": "Planning a trip",
+      "summary": "Start with the essentials.",
+      "officialCheck": false,
+      "featured": true,
+      "tips": [
+        "Decide the purpose and pace of the trip.",
+        "Fix dates, rough budget and number of days.",
+        "Choose a base and add day trips.",
+        "Leave unplanned time."
+      ]
+    },
+    {
+      "id": "researching-destinations",
+      "group": "preparation",
+      "title": "Researching destinations",
+      "summary": "Use more than one source.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Read official tourism and government pages first.",
+        "Cross-check recent reviews and dates.",
+        "Check opening hours, closures and permits.",
+        "Note emergency numbers and local hospitals."
+      ]
+    },
+    {
+      "id": "choosing-season",
+      "group": "preparation",
+      "title": "Choosing the right season",
+      "summary": "Match weather and crowds to your goals.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Check seasonal weather, monsoon and festival dates.",
+        "Consider shoulder seasons for fewer crowds.",
+        "Some roads, passes and parks close for part of the year.",
+        "Look at average rain, not only temperature."
+      ]
+    },
+    {
+      "id": "booking-accommodation",
+      "group": "preparation",
+      "title": "Booking accommodation",
+      "summary": "Location and flexibility matter.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Check the location relative to transport and food.",
+        "Read recent reviews and the cancellation policy.",
+        "Confirm check-in times for late arrivals.",
+        "Save the address in the local language."
+      ]
+    },
+    {
+      "id": "planning-transport",
+      "group": "preparation",
+      "title": "Planning transport",
+      "summary": "Book key legs early.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Book long-distance trains, flights and popular routes early.",
+        "Allow buffer time between connections.",
+        "Check luggage rules.",
+        "Keep digital and printed tickets."
+      ]
+    },
+    {
+      "id": "local-transport",
+      "group": "preparation",
+      "title": "Understanding local transport",
+      "summary": "Learn the basics on arrival.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Check if there are city passes or cards.",
+        "Use ride apps or licensed taxis where available.",
+        "Ask your accommodation for typical fares.",
+        "Keep small change for buses and shared transport."
+      ]
+    },
+    {
+      "id": "currency-budgeting",
+      "group": "preparation",
+      "title": "Currency and budgeting",
+      "summary": "Plan, then track.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Estimate daily costs for stay, food, local transport and activities.",
+        "Add a buffer of around ten per cent.",
+        "Check the current exchange rate and fees.",
+        "Track spending daily."
+      ]
+    },
+    {
+      "id": "travel-safety",
+      "group": "preparation",
+      "title": "Travel safety",
+      "summary": "Practical and calm.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Check official government travel advisories for the destination.",
+        "Share your plans with someone at home.",
+        "Keep valuables out of sight.",
+        "Know local emergency numbers.",
+        "Be careful with night travel and unfamiliar routes."
+      ]
+    },
+    {
+      "id": "digital-copies",
+      "group": "preparation",
+      "title": "Keeping digital copies of documents",
+      "summary": "A simple backup.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Scan passport, visa, tickets and insurance.",
+        "Store copies in cloud storage and offline on your phone.",
+        "Email a copy to yourself and one trusted person."
+      ]
+    },
+    {
+      "id": "home-before-travel",
+      "group": "preparation",
+      "title": "Preparing your home before travelling",
+      "summary": "A short list before you lock up.",
+      "officialCheck": false,
+      "featured": false,
+      "checklist": [
+        {
+          "heading": "Before you leave",
+          "items": [
+            "Clear perishable food",
+            "Take out rubbish",
+            "Unplug non-essential appliances",
+            "Lock doors and windows",
+            "Arrange mail or plant care",
+            "Share spare key or contact with someone you trust"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travelling-with-pets",
+      "group": "special",
+      "title": "Travelling with pets",
+      "summary": "Plan early and check rules.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Check the transport, border and accommodation rules for pets well ahead.",
+        "Visit the vet for health checks and any required paperwork.",
+        "Carry food, water, medicines and familiar bedding.",
+        "Use a secure carrier or harness.",
+        "Plan regular breaks on journeys."
+      ]
+    },
+    {
+      "id": "road-trips-with-dogs",
+      "group": "special",
+      "title": "Road trips with dogs",
+      "summary": "Comfort and safety for dogs.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Use a travel harness or crate secured in the vehicle.",
+        "Never leave a dog alone in a parked car.",
+        "Stop every few hours for water and a walk.",
+        "Carry water, bowls, a leash, waste bags and a first-aid kit.",
+        "Check pet-friendly stays in advance."
+      ]
+    },
+    {
+      "id": "responsible-tourism",
+      "group": "special",
+      "title": "Responsible tourism",
+      "summary": "Leave places as you found them.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Respect local customs and ask before photographing people.",
+        "Support local businesses.",
+        "Avoid single-use plastic where possible.",
+        "Stay on marked trails.",
+        "Do not remove stones, shells, plants or artefacts."
+      ]
+    },
+    {
+      "id": "wildlife-tourism",
+      "group": "special",
+      "title": "Wildlife tourism",
+      "summary": "Watch without disturbing.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Use licensed guides and follow park rules.",
+        "Keep distance and do not feed animals.",
+        "Avoid attractions that involve touching or riding wild animals.",
+        "Move quietly and avoid flash photography."
+      ]
+    },
+    {
+      "id": "trekking-preparation",
+      "group": "special",
+      "title": "Trekking preparation",
+      "summary": "Build up and pack sensibly.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Build fitness with walks and stairs in the weeks before.",
+        "Break in your footwear.",
+        "Check permits, weather and trail conditions.",
+        "Acclimatise gradually at altitude and learn the signs of altitude sickness.",
+        "Tell someone your route."
+      ]
+    },
+    {
+      "id": "travelling-with-photography-equipment",
+      "group": "special",
+      "title": "Travelling with photography equipment",
+      "summary": "Protect and insure your kit.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Carry camera gear in hand luggage.",
+        "Check insurance cover for equipment.",
+        "Use a padded, inconspicuous bag.",
+        "Carry a rain cover and silica gel."
+      ]
+    },
+    {
+      "id": "long-distance-driving",
+      "group": "special",
+      "title": "Long-distance driving",
+      "summary": "Rest and stay alert.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Plan stops about every two hours.",
+        "Avoid driving when tired.",
+        "Check the vehicle before departure.",
+        "Download offline maps and keep fuel above a quarter.",
+        "Check local driving rules and licence requirements."
+      ]
+    },
+    {
+      "id": "remote-locations",
+      "group": "special",
+      "title": "Travelling in remote locations",
+      "summary": "Self-reliance matters.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Tell someone your route and return time.",
+        "Carry extra water, food and a charged phone with offline maps.",
+        "Check mobile coverage and consider a satellite communicator.",
+        "Carry a basic first-aid kit and know how to use it.",
+        "Check permits and seasonal closures."
+      ]
+    },
+    {
+      "id": "pack-light",
+      "group": "habits",
+      "title": "Packing light",
+      "summary": "Less luggage, more freedom.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Plan outfits around a few colours.",
+        "Wear your bulkiest items on travel days.",
+        "Roll clothes or use packing cubes.",
+        "Plan to wash clothes instead of packing more."
+      ]
+    },
+    {
+      "id": "avoid-overpacking",
+      "group": "habits",
+      "title": "Avoiding overpacking",
+      "summary": "A quick filter.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Lay everything out, then remove a third.",
+        "Ask whether you can buy it at the destination.",
+        "Skip 'just in case' items you have never used."
+      ]
+    },
+    {
+      "id": "keeping-memories",
+      "group": "habits",
+      "title": "Keeping travel memories",
+      "summary": "Capture more than photographs.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Keep a small notebook or voice notes.",
+        "Save tickets and small paper keepsakes.",
+        "Write the date and place on your photographs.",
+        "Make a short album after each trip."
+      ]
+    },
+    {
+      "id": "photographing-destinations",
+      "group": "habits",
+      "title": "Photographing destinations",
+      "summary": "See first, then photograph.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Go early for light and fewer people.",
+        "Take wide shots and small details.",
+        "Ask permission before photographing people.",
+        "Respect rules at religious and cultural sites."
+      ]
+    },
+    {
+      "id": "respecting-cultures",
+      "group": "habits",
+      "title": "Respecting local cultures",
+      "summary": "Small gestures matter.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Learn a few local phrases.",
+        "Dress appropriately at religious sites.",
+        "Observe before you act.",
+        "Ask before taking photographs of people."
+      ]
+    },
+    {
+      "id": "reduce-plastic",
+      "group": "habits",
+      "title": "Reducing plastic waste",
+      "summary": "Simple changes.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Carry a refillable water bottle and bag.",
+        "Say no to single-use cutlery and straws.",
+        "Choose solid toiletries.",
+        "Dispose of waste properly."
+      ]
+    },
+    {
+      "id": "long-journeys-comfort",
+      "group": "habits",
+      "title": "Staying comfortable during long journeys",
+      "summary": "Look after yourself.",
+      "officialCheck": false,
+      "featured": false,
+      "tips": [
+        "Dress in layers.",
+        "Drink water and move regularly.",
+        "Carry snacks and a neck pillow.",
+        "Bring headphones and an offline playlist."
+      ]
+    },
+    {
+      "id": "unexpected-situations",
+      "group": "habits",
+      "title": "Managing unexpected travel situations",
+      "summary": "Stay calm and have a plan.",
+      "officialCheck": true,
+      "featured": false,
+      "tips": [
+        "Keep digital copies and insurance details to hand.",
+        "Know your embassy or consulate contact.",
+        "Keep a small cash reserve.",
+        "Be flexible; delays are normal.",
+        "Contact your insurer early if something goes wrong."
+      ]
+    }
+  ]
+}

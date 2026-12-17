@@ -1,0 +1,42 @@
+{
+  "_note": "Items from https://dhanyacm.com/lifegoals that need your confirmation. Not shown on the site.",
+  "source": "dhanyacm.com/lifegoals, read 9 Dec 2026 (strikethrough = completed)",
+  "ambiguous": [
+    {
+      "item": "Visit all 6 Continents",
+      "detail": "Asia, Europe and Australia are crossed out. Africa, North America, South America and Antarctica are not. The line says '6' but lists 7 names."
+    },
+    {
+      "item": "Watch sea",
+      "detail": "Crossed out under 'Australia & New Zealand' but the text is incomplete. Not published; tell me what it should say."
+    },
+    {
+      "item": "Mountain journeys",
+      "detail": "Only Nilgiri Mountain Railway and Kalka-Shimla Railway are crossed out. Darjeeling, Matheran and Kangra Valley are not."
+    },
+    {
+      "item": "Hot springs",
+      "detail": "'2003 Manali, Leh' - confirm both places belong to 2003."
+    },
+    {
+      "item": "Thailand 2007",
+      "detail": "Undersea walking, parasailing and the floating market: only the floating market names a place (Bangkok)."
+    },
+    {
+      "item": "Thar Desert camping",
+      "detail": "No place, state or year. Rajasthan is assumed."
+    },
+    {
+      "item": "Entries with no year",
+      "detail": "Rishikesh rafting, Alleppey houseboat, Ladakh lakes, Taj Mahal sunrise, Bangalore-Goa road trip, Nilgiri and Shimla railways, French Riviera, Great Ocean Road dive, Tasman speed boat, Thar camping."
+    }
+  ],
+  "notPublishedAsTravel": [
+    "Run a 10K",
+    "Volunteer for an organisation that helps children with special needs",
+    "Adopt a pet from a shelter"
+  ],
+  "includedButNotTravel": [
+    "Plant trees in a reforestation program - Bangalore 2000s (published as a 'Unique experience'; remove if you prefer)"
+  ]
+}

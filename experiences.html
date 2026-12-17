@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiences | The Secret Trails</title>
+<meta name="description" content="Experiences we have completed, from adventure and wildlife to rail journeys and slow travel. Browse by category and location.">
+<meta property="og:title" content="Experiences | The Secret Trails">
+<meta property="og:description" content="Experiences we have completed, from adventure and wildlife to rail journeys and slow travel. Browse by category and location.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thesecrettrails.com/images/hero.jpg">
+<meta name="theme-color" content="#3b4d3a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-nav="experiences.html">
+<main id="main">
+<div class="wrap">
+  <div id="head"><div class="page-head"><h1>Experiences</h1><p>Experiences we've lived. Browse by category or location.</p></div></div>
+  <div class="filters" id="filters" role="search">
+    <input type="search" id="q" placeholder="Search experiences" aria-label="Search experiences">
+    <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
+    <select id="loc" aria-label="Filter by country"><option value="">All countries</option></select>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+  <div id="exp"></div>
+</div>
+</main>
+<noscript><p class="wrap">This site needs JavaScript to load its content.</p></noscript>
+<script src="js/common.js"></script>
+<script src="js/experiences.js"></script>
+</body>
+</html>

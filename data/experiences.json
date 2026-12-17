@@ -1,0 +1,571 @@
+{
+  "_note": "Add an experience by copying an entry. 'categories' must use ids from 'categories'.",
+  "categories": [
+    {
+      "id": "adventure",
+      "name": "Adventure"
+    },
+    {
+      "id": "trekking-hiking",
+      "name": "Trekking and hiking"
+    },
+    {
+      "id": "nature-wildlife",
+      "name": "Nature and wildlife"
+    },
+    {
+      "id": "water-activities",
+      "name": "Water activities"
+    },
+    {
+      "id": "cultural",
+      "name": "Cultural experiences"
+    },
+    {
+      "id": "heritage",
+      "name": "Heritage and architecture"
+    },
+    {
+      "id": "rail-journeys",
+      "name": "Rail journeys"
+    },
+    {
+      "id": "road-trips",
+      "name": "Road trips"
+    },
+    {
+      "id": "unique",
+      "name": "Unique experiences"
+    },
+    {
+      "id": "slow-travel",
+      "name": "Slow travel"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "river-rafting",
+      "name": "River rafting",
+      "categories": [
+        "adventure",
+        "water-activities"
+      ],
+      "locations": [
+        "Sikkim",
+        "Dandeli, Karnataka",
+        "Coorg, Karnataka"
+      ],
+      "country": "India",
+      "when": "Coorg 2005; Sikkim 2007; Dandeli 2009",
+      "description": "White-water rafting on rivers in Sikkim, Dandeli and Coorg.",
+      "relatedDestinations": [
+        "sikkim",
+        "dandeli",
+        "coorg"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "kayaking-karwar",
+      "name": "Kayaking at Karwar",
+      "categories": [
+        "water-activities",
+        "adventure"
+      ],
+      "locations": [
+        "Karwar, Karnataka"
+      ],
+      "country": "India",
+      "when": "2005",
+      "description": "Kayaking on the Karnataka coast.",
+      "relatedDestinations": [
+        "karwar"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "valley-of-flowers-trek",
+      "name": "Valley of Flowers",
+      "categories": [
+        "trekking-hiking",
+        "nature-wildlife"
+      ],
+      "locations": [
+        "Uttarakhand"
+      ],
+      "country": "India",
+      "when": "August 2009",
+      "description": "A visit to the high-altitude Valley of Flowers, reached on foot.",
+      "relatedDestinations": [
+        "valley-of-flowers"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "thar-camping",
+      "name": "Camping in the Thar Desert",
+      "categories": [
+        "adventure",
+        "unique"
+      ],
+      "locations": [
+        "Jaisalmer, Rajasthan"
+      ],
+      "country": "India",
+      "when": "",
+      "description": "A night camping in the desert near Jaisalmer.",
+      "relatedDestinations": [
+        "thar-desert"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Year not given."
+    },
+    {
+      "id": "rishikesh-rafting",
+      "name": "White-water rafting in Rishikesh",
+      "categories": [
+        "adventure",
+        "water-activities"
+      ],
+      "locations": [
+        "Rishikesh, Uttarakhand"
+      ],
+      "country": "India",
+      "when": "",
+      "description": "White-water rafting on the Ganga near Rishikesh.",
+      "relatedDestinations": [
+        "rishikesh"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "alleppey-houseboat",
+      "name": "Backwater sunset on a houseboat",
+      "categories": [
+        "water-activities",
+        "slow-travel",
+        "nature-wildlife"
+      ],
+      "locations": [
+        "Alleppey, Kerala"
+      ],
+      "country": "India",
+      "when": "",
+      "description": "An evening on a houseboat in the Kerala backwaters.",
+      "relatedDestinations": [
+        "alleppey"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "hot-springs",
+      "name": "Hot springs",
+      "categories": [
+        "nature-wildlife",
+        "unique"
+      ],
+      "locations": [
+        "Manali, Himachal Pradesh",
+        "Leh, Ladakh"
+      ],
+      "country": "India",
+      "when": "2003",
+      "description": "Taking a dip in natural hot springs in the mountains.",
+      "relatedDestinations": [
+        "manali",
+        "ladakh"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Page says '2003 Manali, Leh' without saying whether both places belong to 2003."
+    },
+    {
+      "id": "ladakh-lakes",
+      "name": "Changing colours of the lakes of Ladakh",
+      "categories": [
+        "nature-wildlife"
+      ],
+      "locations": [
+        "Ladakh"
+      ],
+      "country": "India",
+      "when": "",
+      "description": "Watching high-altitude lakes change colour through the day.",
+      "relatedDestinations": [
+        "ladakh"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Which lakes and which year are not given."
+    },
+    {
+      "id": "taj-mahal-sunrise",
+      "name": "Sunrise at the Taj Mahal",
+      "categories": [
+        "heritage"
+      ],
+      "locations": [
+        "Agra, Uttar Pradesh"
+      ],
+      "country": "India",
+      "when": "",
+      "description": "Visiting the Taj Mahal at sunrise.",
+      "relatedDestinations": [
+        "agra"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "bangalore-goa-road-trip",
+      "name": "Road trip from Bangalore to Goa",
+      "categories": [
+        "road-trips"
+      ],
+      "locations": [
+        "Bangalore, Karnataka",
+        "Goa"
+      ],
+      "country": "India",
+      "when": "",
+      "description": "A drive from Bangalore to Goa.",
+      "relatedDestinations": [
+        "goa"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": true,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Year, route and stops not given."
+    },
+    {
+      "id": "mountain-railways",
+      "name": "Mountain railway journeys",
+      "categories": [
+        "rail-journeys",
+        "heritage"
+      ],
+      "locations": [
+        "Nilgiris, Tamil Nadu",
+        "Shimla, Himachal Pradesh"
+      ],
+      "country": "India",
+      "when": "",
+      "description": "Journeys on the Nilgiri Mountain Railway and the Kalka–Shimla Railway.",
+      "relatedDestinations": [
+        "nilgiris",
+        "shimla"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": true,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Page lists five railways but strikes through only Nilgiri and Kalka-Shimla. Darjeeling, Matheran and Kangra Valley are not marked as completed."
+    },
+    {
+      "id": "undersea-walking",
+      "name": "Undersea walking",
+      "categories": [
+        "adventure",
+        "water-activities"
+      ],
+      "locations": [
+        "Thailand"
+      ],
+      "country": "Thailand",
+      "when": "2007",
+      "description": "Walking on the sea floor with a helmet diving system.",
+      "relatedDestinations": [],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Place within Thailand not given."
+    },
+    {
+      "id": "parasailing",
+      "name": "Parasailing",
+      "categories": [
+        "adventure",
+        "water-activities"
+      ],
+      "locations": [
+        "Thailand"
+      ],
+      "country": "Thailand",
+      "when": "2007",
+      "description": "Parasailing over the sea.",
+      "relatedDestinations": [],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Place within Thailand not given."
+    },
+    {
+      "id": "floating-market-bangkok",
+      "name": "Floating market in Bangkok",
+      "categories": [
+        "cultural"
+      ],
+      "locations": [
+        "Bangkok"
+      ],
+      "country": "Thailand",
+      "when": "2007",
+      "description": "Visiting a floating market near Bangkok.",
+      "relatedDestinations": [
+        "bangkok"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "trevi-fountain",
+      "name": "A wish at the Trevi Fountain",
+      "categories": [
+        "cultural",
+        "heritage"
+      ],
+      "locations": [
+        "Rome"
+      ],
+      "country": "Italy",
+      "when": "October 2001; June 2004",
+      "description": "Tossing a coin into the Trevi Fountain.",
+      "relatedDestinations": [
+        "rome"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "vatican-speech",
+      "name": "Hearing the Pope speak at the Vatican",
+      "categories": [
+        "cultural"
+      ],
+      "locations": [
+        "Vatican City, Rome"
+      ],
+      "country": "Italy",
+      "when": "October 2001; June 2004",
+      "description": "Attending a papal address in Vatican City.",
+      "relatedDestinations": [
+        "rome"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "mount-etna-visit",
+      "name": "Visiting an active volcano",
+      "categories": [
+        "nature-wildlife",
+        "adventure"
+      ],
+      "locations": [
+        "Mount Etna, Sicily"
+      ],
+      "country": "Italy",
+      "when": "June 2004",
+      "description": "A visit to Mount Etna, one of Europe's active volcanoes.",
+      "relatedDestinations": [
+        "mount-etna"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "changing-of-the-guard",
+      "name": "Changing of the Guard in London",
+      "categories": [
+        "cultural",
+        "heritage"
+      ],
+      "locations": [
+        "London"
+      ],
+      "country": "United Kingdom",
+      "when": "August 2004",
+      "description": "Watching the Changing of the Guard ceremony.",
+      "relatedDestinations": [
+        "london"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "keukenhof-tulips",
+      "name": "Keukenhof during the tulip season",
+      "categories": [
+        "nature-wildlife",
+        "cultural"
+      ],
+      "locations": [
+        "Lisse, South Holland"
+      ],
+      "country": "Netherlands",
+      "when": "April–May 2025",
+      "description": "Walking through the spring gardens of Keukenhof.",
+      "relatedDestinations": [
+        "keukenhof"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "great-ocean-road-diving",
+      "name": "Diving on the Great Ocean Road",
+      "categories": [
+        "water-activities",
+        "adventure"
+      ],
+      "locations": [
+        "Great Ocean Road, Victoria"
+      ],
+      "country": "Australia",
+      "when": "",
+      "description": "A dive along the Great Ocean Road in Victoria.",
+      "relatedDestinations": [
+        "great-ocean-road",
+        "melbourne"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Year not given."
+    },
+    {
+      "id": "tasman-speed-boat",
+      "name": "Speed boat on the Tasman Peninsula",
+      "categories": [
+        "water-activities",
+        "adventure",
+        "nature-wildlife"
+      ],
+      "locations": [
+        "Tasman Peninsula, Tasmania"
+      ],
+      "country": "Australia",
+      "when": "",
+      "description": "A speed boat trip along the Tasmanian coast.",
+      "relatedDestinations": [
+        "tasman-peninsula"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "No year given."
+    },
+    {
+      "id": "notre-dame",
+      "name": "Notre-Dame Cathedral, Paris",
+      "categories": [
+        "heritage"
+      ],
+      "locations": [
+        "Paris"
+      ],
+      "country": "France",
+      "when": "2004",
+      "description": "Visiting Notre-Dame de Paris.",
+      "relatedDestinations": [
+        "paris"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "riviera-summer",
+      "name": "Summer on the French Riviera",
+      "categories": [
+        "slow-travel"
+      ],
+      "locations": [
+        "French Riviera"
+      ],
+      "country": "France",
+      "when": "",
+      "description": "A summer on the Mediterranean coast of France.",
+      "relatedDestinations": [
+        "french-riviera"
+      ],
+      "photos": [],
+      "notes": "",
+      "featured": true,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Year and towns not given."
+    },
+    {
+      "id": "reforestation",
+      "name": "Reforestation programme",
+      "categories": [
+        "unique"
+      ],
+      "locations": [
+        "Bangalore, Karnataka"
+      ],
+      "country": "India",
+      "when": "2000s",
+      "description": "Planting trees as part of a reforestation programme.",
+      "relatedDestinations": [],
+      "photos": [],
+      "notes": "",
+      "featured": false,
+      "added": "2026-12-09",
+      "needsConfirmation": true,
+      "confirmNote": "Listed under 'Meaningful Moments' on the Life Goals page; not a travel item. Remove if you prefer."
+    }
+  ]
+}
